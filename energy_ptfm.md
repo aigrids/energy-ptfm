@@ -1,4 +1,4 @@
-# Energy PTFM - INESC TEC - Technical Documentation
+# Energy PTFM - Technical Documentation
 
 A foundational model for energy trained on Portuguese data. Developed at INESC TEC.
 
