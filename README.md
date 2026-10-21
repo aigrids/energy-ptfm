@@ -13,10 +13,10 @@ Energy PTFM is a spatio-temporal Transformer, written in PyTorch, that makes day
 
 ## Documentation
 
-| Document                                                                   | What it covers                                                                                                                                       |
-| -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [energy_ptfm.md](energy_ptfm.md)                                           | Technical documentation: architecture, training, checkpoints, datasets and covariates, forecast domains, API endpoint reference and request examples |
-| [EnergyPTFM-Backend-Architecture.pdf](EnergyPTFM-Backend-Architecture.pdf) | A visual walkthrough of the architecture, training, checkpoints, Python libraries used, request routing and the API endpoints                        |
+| Document                                                   | What it covers                                                                                                                                       |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [energy_ptfm.md](energy_ptfm.md)                           | Technical documentation: architecture, training, checkpoints, datasets and covariates, forecast domains, API endpoint reference and request examples |
+| [EnergyPTFM-Architecture.pdf](EnergyPTFM-Architecture.pdf) | A visual walkthrough of the architecture, training, checkpoints, Python libraries used, request routing and the API endpoints                        |
 
 Jump straight to a section of the technical documentation:
 
