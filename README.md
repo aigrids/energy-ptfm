@@ -1,6 +1,6 @@
 # Energy PTFM
 
-A foundational model for energy trained on Portuguese data. Developed at INESC TEC.
+A foundational model for energy forecast trained on Portuguese data. Developed at INESC TEC.
 
 ## Summary
 
