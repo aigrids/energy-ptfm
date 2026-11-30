@@ -1,0 +1,160 @@
+{
+ "context": {
+  "context_end": "2025-06-09 23:00:00+00:00",
+  "context_start": "2025-05-27 00:00:00+00:00",
+  "context_years_back": 0,
+  "start": "2025-06-10 00:00:00+00:00"
+ },
+ "domain": "national_cons_total",
+ "forecast_start": "2025-06-10T00:00:00",
+ "n_hours": 24,
+ "n_nodes": 1,
+ "predictions": [
+  {
+   "datetime_utc": "2025-06-10 00:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 5234167.3438
+  },
+  {
+   "datetime_utc": "2025-06-10 01:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 5019181.0938
+  },
+  {
+   "datetime_utc": "2025-06-10 02:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 4893422.5625
+  },
+  {
+   "datetime_utc": "2025-06-10 03:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 4825362.5313
+  },
+  {
+   "datetime_utc": "2025-06-10 04:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 4905715.5312
+  },
+  {
+   "datetime_utc": "2025-06-10 05:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 5097787.0937
+  },
+  {
+   "datetime_utc": "2025-06-10 06:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 5454469.2812
+  },
+  {
+   "datetime_utc": "2025-06-10 07:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6068834.8438
+  },
+  {
+   "datetime_utc": "2025-06-10 08:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6454751.8125
+  },
+  {
+   "datetime_utc": "2025-06-10 09:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6420974.3437
+  },
+  {
+   "datetime_utc": "2025-06-10 10:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6431038.25
+  },
+  {
+   "datetime_utc": "2025-06-10 11:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6259337.8438
+  },
+  {
+   "datetime_utc": "2025-06-10 12:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6098831.8438
+  },
+  {
+   "datetime_utc": "2025-06-10 13:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6156633.7187
+  },
+  {
+   "datetime_utc": "2025-06-10 14:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6118791.625
+  },
+  {
+   "datetime_utc": "2025-06-10 15:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6106920.6875
+  },
+  {
+   "datetime_utc": "2025-06-10 16:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6024879.375
+  },
+  {
+   "datetime_utc": "2025-06-10 17:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6162675.5
+  },
+  {
+   "datetime_utc": "2025-06-10 18:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6475640.9063
+  },
+  {
+   "datetime_utc": "2025-06-10 19:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6773673.5
+  },
+  {
+   "datetime_utc": "2025-06-10 20:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6722513.5937
+  },
+  {
+   "datetime_utc": "2025-06-10 21:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 6364594.5937
+  },
+  {
+   "datetime_utc": "2025-06-10 22:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 5924878.5625
+  },
+  {
+   "datetime_utc": "2025-06-10 23:00:00+00:00",
+   "node": "PT",
+   "unit": "kWh",
+   "value": 5503872.75
+  }
+ ],
+ "source": "derived",
+ "unit": "kWh"
+}

@@ -1,0 +1,23 @@
+# API foundational sempre ativa.
+#   docker compose up -d --build      → constrói e arranca em background
+#   docker compose logs -f fm-api     → ver o arranque (carrega 3 checkpoints)
+#   docker compose ps / down          → estado / parar
+services:
+  fm-api:
+    build: .
+    image: fm-api:latest
+    container_name: fm-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # repositório inteiro: código + dados (eredes/weather/price) + models/*
+      - ./:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped          # reinicia sozinha (reboot, crash) → "sempre ativa"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 180s             # arranque carrega fm_v1 + fm_moe + v1.00 + painéis

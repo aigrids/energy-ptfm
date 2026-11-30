@@ -17,6 +17,7 @@ Energy PTFM is a spatio-temporal Transformer, written in PyTorch, that makes day
 | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [energy_ptfm.md](energy_ptfm.md)                           | Technical documentation: architecture, training, checkpoints, datasets and covariates, forecast domains, API endpoint reference and request examples |
 | [EnergyPTFM-Architecture.pdf](EnergyPTFM-Architecture.pdf) | A visual walkthrough of the architecture, training, checkpoints, Python libraries used, request routing and the API endpoints                        |
+| [energy-ptfm-main/README.md](energy-ptfm-main/README.md)   | How to install, run, train and evaluate the model from source                                                                                        |
 
 Jump straight to a section of the technical documentation:
 
@@ -25,6 +26,24 @@ Jump straight to a section of the technical documentation:
 - [Forecast domains](energy_ptfm.md#2-forecast-domains) and [Subdomains](energy_ptfm.md#3-subdomains)
 - [Endpoint reference](energy_ptfm.md#endpoint-reference) and [Examples](energy_ptfm.md#examples)
 - [Grid analysis](energy_ptfm.md#grid-analysis) (prototype)
+
+## Code
+
+The model's source code lives in [`energy-ptfm-main/`](energy-ptfm-main). It holds the PyTorch model, the FastAPI forecast service, the training and evaluation scripts, demos, tests and notebooks. Its [README](energy-ptfm-main/README.md) covers setup, running the API (locally or with Docker), training, evaluation and the expected data layout.
+
+```
+energy-ptfm-main/
+  src/fm/        model, datasets, forecast domains, predictors, grid analysis and the API (fm.api:app)
+  training/      MAE pre-training, multi-domain fine-tuning, single-domain training, calibration
+  evaluation/    benchmarks against Chronos, OpenSTEF and E-Redes' own forecasts
+  experiments/   one-off analyses and what-if scenarios
+  demo/          interactive menu and day-forecast scripts
+  tests/         API smoke test and response snapshots
+  notebooks/     preprocessing, ERA5 access, Chronos fine-tuning, legacy pre-train / fine-tune
+  docs/          a copy of energy_ptfm.md
+```
+
+Model checkpoints (`models/`) and datasets (`data/`) are not included in this repository.
 
 ## Data
 

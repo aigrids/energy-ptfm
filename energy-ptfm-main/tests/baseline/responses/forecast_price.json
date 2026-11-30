@@ -1,0 +1,160 @@
+{
+ "context": {
+  "context_end": "2025-06-09 23:00:00+00:00",
+  "context_start": "2025-05-27 00:00:00+00:00",
+  "context_years_back": 0,
+  "start": "2025-06-10 00:00:00+00:00"
+ },
+ "domain": "price",
+ "forecast_start": "2025-06-10T00:00:00",
+ "n_hours": 24,
+ "n_nodes": 1,
+ "predictions": [
+  {
+   "datetime_utc": "2025-06-10 00:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 54.7573
+  },
+  {
+   "datetime_utc": "2025-06-10 01:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 44.2053
+  },
+  {
+   "datetime_utc": "2025-06-10 02:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 38.7191
+  },
+  {
+   "datetime_utc": "2025-06-10 03:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 42.489
+  },
+  {
+   "datetime_utc": "2025-06-10 04:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 62.7561
+  },
+  {
+   "datetime_utc": "2025-06-10 05:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 79.3858
+  },
+  {
+   "datetime_utc": "2025-06-10 06:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 90.4174
+  },
+  {
+   "datetime_utc": "2025-06-10 07:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 93.1333
+  },
+  {
+   "datetime_utc": "2025-06-10 08:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 92.6499
+  },
+  {
+   "datetime_utc": "2025-06-10 09:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 86.0241
+  },
+  {
+   "datetime_utc": "2025-06-10 10:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 75.5544
+  },
+  {
+   "datetime_utc": "2025-06-10 11:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 70.5368
+  },
+  {
+   "datetime_utc": "2025-06-10 12:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 57.5901
+  },
+  {
+   "datetime_utc": "2025-06-10 13:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 46.2844
+  },
+  {
+   "datetime_utc": "2025-06-10 14:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 46.947
+  },
+  {
+   "datetime_utc": "2025-06-10 15:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 47.4081
+  },
+  {
+   "datetime_utc": "2025-06-10 16:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 52.134
+  },
+  {
+   "datetime_utc": "2025-06-10 17:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 70.6289
+  },
+  {
+   "datetime_utc": "2025-06-10 18:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 86.6808
+  },
+  {
+   "datetime_utc": "2025-06-10 19:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 87.2944
+  },
+  {
+   "datetime_utc": "2025-06-10 20:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 83.4828
+  },
+  {
+   "datetime_utc": "2025-06-10 21:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 73.3623
+  },
+  {
+   "datetime_utc": "2025-06-10 22:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 68.431
+  },
+  {
+   "datetime_utc": "2025-06-10 23:00:00+00:00",
+   "node": "PT",
+   "unit": "EUR/MWh",
+   "value": 64.4326
+  }
+ ],
+ "source": "price",
+ "unit": "EUR/MWh"
+}

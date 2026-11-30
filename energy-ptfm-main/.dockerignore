@@ -1,0 +1,4 @@
+# Build context mínimo: só o requirements.txt é preciso para construir a imagem.
+# Tudo o resto (código, dados, modelos) entra por bind-mount em runtime.
+*
+!requirements.txt

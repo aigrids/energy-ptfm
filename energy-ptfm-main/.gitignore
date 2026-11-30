@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Editor / OS
+.DS_Store
+*.bak
+*.swp
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Raw / processed datasets (kept out of git — too large, regenerable)
+/data
+/moved_data
+/data_pipeline
+
+# Arrays dumped from the running API after the 2026-10-13 data loss (large, local only)
+/recovered_from_memory/
+
+# Scratch outputs
+*.tmp
+
+# Run logs: the historical ones in logs/ are tracked on purpose; new ones are not
+*.log

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fm"
+version = "0.1.0"
+description = "Foundational model for the Portuguese electricity sector (CPES/INESC TEC + E-Redes)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi==0.136.3",
+    "numpy==2.4.4",
+    "pandas==3.0.3",
+    "polars==1.41.2",
+    "pyarrow==24.0.0",
+    "pydantic==2.13.4",
+    "scipy==1.17.1",
+    "torch==2.4.1",
+    "uvicorn[standard]==0.48.0",
+]
+# Dependencies are pinned in requirements.txt (torch is installed separately, CPU/GPU).
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
