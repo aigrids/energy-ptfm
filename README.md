@@ -54,3 +54,7 @@ Every dataset used is publicly available (see more details on [energy_ptfm.md](e
 - **ECMWF IFS** via [Open-Meteo](https://open-meteo.com): future weather covariates at forecast time.
 - **[OMIE](https://www.omie.es):** day-ahead price for the Portuguese zone.
 - **[GeoNames](https://download.geonames.org/export/zip/PT.zip):** postal-code coordinates.
+
+## License
+
+The source code in [`energy-ptfm-main/`](energy-ptfm-main) is released under the [MIT License](LICENSE), © 2026 INESC TEC.

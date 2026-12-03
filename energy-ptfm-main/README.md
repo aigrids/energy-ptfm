@@ -137,3 +137,7 @@ The E-Redes portal has changed since the models were trained. `fetch_eredes.py` 
 the files whose datasets were split, renamed or removed (Feb-2024 postal-code consumption,
 quarterly UPAC, service-continuity columns); its docstring lists each one.
 `notebooks/data_manipulation.ipynb` documents an alternative ERA5 route through Destination Earth.
+
+## License
+
+Released under the [MIT License](../LICENSE), © 2026 INESC TEC.
